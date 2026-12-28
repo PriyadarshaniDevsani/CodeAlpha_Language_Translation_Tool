@@ -47,13 +47,13 @@ Task1_Language_Translation_Tool/
 ### 1. Clone the repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/PriyadarshaniDevsani/CodeAlpha_Language_Translation_Tool.git
 ```
 
 ### 2. Navigate to the project folder
 
 ```bash
-cd Task1_Language_Translation_Tool
+cd CodeAlpha_Language_Translation_Tool
 ```
 
 ### 3. Install the required libraries
@@ -82,24 +82,30 @@ The application will open in your web browser.
 
 ## 🔗 Translation API
 
-This project uses the MyMemory Translation API to process translation requests.
+This application integrates the MyMemory Translation API to translate text between supported languages.
 
-API Endpoint:
+**API Endpoint:**
 
 https://api.mymemory.translated.net/get
+
+The application sends translation requests to the API and displays the translated response to the user.
+
+## 🎯 Project Objective
+
+The objective of this project is to develop a simple and accessible language translation tool that helps users translate text between multiple languages through an interactive interface.
 
 ## ⚠️ Note
 
 Machine-generated translations may occasionally contain grammatical errors or inaccurate expressions. Translation quality can vary depending on the language pair and context.
 
-An internet connection is required to use the translation service.
+An active internet connection is required to use the translation service.
 
 ## 👩‍💻 Author
 
-Priyadarshani Devsani
+**Priyadarshani Devsani**
 
 Developed as part of the CodeAlpha Artificial Intelligence Internship.
 
 ## 📌 Project
 
-Language Translation Tool – CodeAlpha AI Internship
+**Language Translation Tool – CodeAlpha AI Internship**
