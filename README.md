@@ -38,8 +38,10 @@ A simple and user-friendly language translation application developed using Pyth
 Task1_Language_Translation_Tool/
 │
 ├── app.py
+├── Language_Translation_Tool.ipynb
 ├── requirements.txt
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 ## ⚙️ Installation and Setup
